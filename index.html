@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form Input Types Illustration</title>
+    <style>
+      body {
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+        margin: 0;
+        min-height: 100vh;
+      }
+      h1 {
+        text-align: center;
+        color: #312e81;
+        margin-top: 2em;
+        margin-bottom: 2em;
+        font-size: 2.2em;
+        letter-spacing: 1px;
+      }
+      form {
+        max-width: 480px;
+        margin: 2em auto;
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 4px 24px rgba(49, 46, 129, 0.08),
+          0 1.5px 6px rgba(49, 46, 129, 0.04);
+        padding: 2em 2em 1em 2em;
+      }
+      .form-group {
+        margin-bottom: 1.5em;
+      }
+      label {
+        display: block;
+        margin-bottom: 0.5em;
+        font-weight: 500;
+        color: #4338ca;
+        letter-spacing: 0.5px;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 0.7em 1em;
+        border: 1.5px solid #a5b4fc;
+        border-radius: 8px;
+        background: #f3f4f6;
+        font-size: 1em;
+        color: #312e81;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        box-shadow: 0 1px 2px rgba(49, 46, 129, 0.03);
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        border-color: #6366f1;
+        outline: none;
+        box-shadow: 0 0 0 2px #6366f133;
+      }
+      input[type="color"] {
+        padding: 0.2em;
+        height: 2.5em;
+        border: none;
+        background: none;
+      }
+      input[type="range"] {
+        accent-color: #6366f1;
+        margin-top: 0.5em;
+      }
+      input[type="checkbox"],
+      input[type="radio"] {
+        width: auto;
+        margin-right: 0.5em;
+        accent-color: #6366f1;
+      }
+      .inline {
+        width: auto;
+        display: inline-block;
+        margin-right: 1em;
+      }
+      button {
+        background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 0.7em 1.5em;
+        font-size: 1em;
+        font-weight: 600;
+        cursor: pointer;
+        margin-right: 0.7em;
+        box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+        transition: background 0.2s, box-shadow 0.2s;
+      }
+      button:hover {
+        background: linear-gradient(90deg, #4338ca 0%, #6366f1 100%);
+        box-shadow: 0 4px 16px rgba(99, 102, 241, 0.12);
+      }
+      ::placeholder {
+        color: #a5b4fc;
+        opacity: 1;
+      }
+      select {
+        background: #f3f4f6;
+        color: #312e81;
+      }
+      textarea {
+        resize: vertical;
+        min-height: 2.5em;
+      }
+      @media (max-width: 600px) {
+        form {
+          padding: 1em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Form Input Types Illustration</h1>
+    <form>
+      <div class="form-group">
+        <label for="bgcolor">Body Background Color</label>
+        <input type="color" id="bgcolor" name="bgcolor" value="#f8fafc" />
+      </div>
+      <div class="form-group">
+        <label for="text">Text</label>
+        <input type="text" id="text" name="text" />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" />
+      </div>
+      <div class="form-group">
+        <label for="number">Number</label>
+        <input type="number" id="number" name="number" />
+      </div>
+      <div class="form-group">
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" />
+      </div>
+      <div class="form-group">
+        <div class="form-group">
+          <label for="text">Text</label>
+          <input
+            type="text"
+            id="text"
+            name="text"
+            placeholder="Enter text..."
+          />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password..."
+          />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="your@email.com"
+          />
+        </div>
+        <div class="form-group">
+          <label for="number">Number</label>
+          <input type="number" id="number" name="number" placeholder="123..." />
+        </div>
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" />
+        </div>
+        <div class="form-group">
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" />
+        </div>
+        <div class="form-group">
+          <label for="color">Color</label>
+          <input type="color" id="color" name="color" />
+        </div>
+        <div class="form-group">
+          <label for="range">Range</label>
+          <input type="range" id="range" name="range" min="0" max="100" />
+        </div>
+        <div class="form-group">
+          <label for="file">File</label>
+          <input type="file" id="file" name="file" />
+        </div>
+        <div class="form-group">
+          <label for="checkbox">Checkbox</label>
+          <input type="checkbox" id="checkbox" name="checkbox" />
+        </div>
+        <div class="form-group">
+          <label>Radio</label>
+          <input
+            type="radio"
+            id="radio1"
+            name="radio"
+            value="1"
+            class="inline"
+          />
+          <label for="radio1" class="inline">Option 1</label>
+          <input
+            type="radio"
+            id="radio2"
+            name="radio"
+            value="2"
+            class="inline"
+          />
+          <label for="radio2" class="inline">Option 2</label>
+        </div>
+        <div class="form-group">
+          <label for="tel">Telephone</label>
+          <input type="tel" id="tel" name="tel" placeholder="(555) 555-5555" />
+        </div>
+        <div class="form-group">
+          <label for="url">URL</label>
+          <input
+            type="url"
+            id="url"
+            name="url"
+            placeholder="https://example.com"
+          />
+        </div>
+        <div class="form-group">
+          <label for="search">Search</label>
+          <input
+            type="search"
+            id="search"
+            name="search"
+            placeholder="Search..."
+          />
+        </div>
+        <div class="form-group">
+          <label for="select">Select</label>
+          <select id="select" name="select">
+            <option value="">Choose...</option>
+            <option value="A">Option A</option>
+            <option value="B">Option B</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="textarea">Textarea</label>
+          <textarea
+            id="textarea"
+            name="textarea"
+            rows="3"
+            placeholder="Type your message..."
+          ></textarea>
+        </div>
+        <div class="form-group" style="text-align: center">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+      </div>
+    </form>
+    <script>
+      const colorInput = document.getElementById("bgcolor");
+      colorInput.addEventListener("input", function () {
+        document.body.style.background = colorInput.value;
+      });
+    </script>
+  </body>
+</html>
